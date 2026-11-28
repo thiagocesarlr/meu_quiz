@@ -128,5 +128,4 @@ Usei uma IA (Claude, da Anthropic) como mentor durante o desenvolvimento.
 - Corrigi o erro de acentos que apareceu durante os testes.
 
 
-## Funcionalidades extras
 
