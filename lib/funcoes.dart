@@ -1,4 +1,5 @@
 import 'dart:io';
+import 'dart:convert';
 
 import 'pergunta.dart';
 
@@ -6,7 +7,7 @@ import 'pergunta.dart';
 String lerNome() {
   while (true) {
     stdout.write('Qual é o seu nome? ');
-    String? nome = stdin.readLineSync();
+    String? nome = stdin.readLineSync(encoding: utf8);
 
     if (nome == null || nome.trim().isEmpty) {
       print('Você precisa digitar um nome. Tente de novo.');
